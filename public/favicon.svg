@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="16" cy="16" r="16" fill="#222222"/>
+  <!-- Cocktail glass -->
+  <path
+    d="M10 8L16 15L22 8H10Z"
+    fill="#d9bc80"
+    opacity="0.3"
+  />
+  <path
+    d="M16 15L16 24M13 24H19"
+    stroke="#d9bc80"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M10 8H22L16 15L10 8Z"
+    stroke="#d9bc80"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+</svg>

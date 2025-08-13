@@ -1,0 +1,567 @@
+{
+  "Rum": {
+    "French style, Agricole": [
+      {
+        "name": "Admiral Rodney",
+        "price": "4000 Ft"
+      },
+      {
+        "name": "Chairman's Reserve 2009 Vintage (Saint Lucia)",
+        "price": "5600 Ft"
+      },
+      {
+        "name": "Chairman's Reserve Legacy",
+        "price": "3000 Ft"
+      },
+      {
+        "name": "Chairman's Reserve The Forgotten Casks",
+        "price": "4000 Ft"
+      },
+      {
+        "name": "French West Indies VO Rum",
+        "price": "4000 Ft"
+      },
+      {
+        "name": "Glément",
+        "price": "3000 Ft"
+      },
+      {
+        "name": "Saint James Royal Ambré Rum (Martinique)",
+        "price": "2800 Ft"
+      }
+    ],
+    "Jamaica, Trinidad & Tobago": [
+      {
+        "name": "Adelphi Selection 12 years Jamaica",
+        "price": "9600 Ft"
+      },
+      {
+        "name": "Albert Michler Rum",
+        "price": "2600 Ft"
+      },
+      {
+        "name": "Angostura 7 years",
+        "price": "2500 Ft"
+      },
+      {
+        "name": "Appleton Estate Reserve Blend",
+        "price": "3000 Ft"
+      },
+      {
+        "name": "Appleton Estate Signature",
+        "price": "2600 Ft"
+      },
+      {
+        "name": "Cane Island TRINIDAD 8 years",
+        "price": "4400 Ft"
+      },
+      {
+        "name": "Caroni 18 Years Navy",
+        "price": "30800 Ft",
+        "img": "./images/p_9b12f56e737685bd71e2392e04ee.jpg"
+      },
+      {
+        "name": "Hampden 2010 LROK",
+        "price": "9500 Ft"
+      },
+      {
+        "name": "Hampden 8 years",
+        "price": "5600 Ft"
+      },
+      {
+        "name": "Hampden HLCF Classic",
+        "price": "5900 Ft"
+      },
+      {
+        "name": "Mezan 16 years Trinidad",
+        "price": "5900 Ft"
+      },
+      {
+        "name": "Mezan XO Jamaica",
+        "price": "3900 Ft"
+      },
+      {
+        "name": "Papalin 10 years old",
+        "price": "9200 Ft"
+      },
+      {
+        "name": "Papalin 7 years old",
+        "price": "4900 Ft"
+      },
+      {
+        "name": "Plantation Xaymaca",
+        "price": "3400 Ft"
+      },
+      {
+        "name": "Worthy Park Jamaica Rum",
+        "price": "5800 Ft"
+      }
+    ],
+    "Spanish style": [
+      {
+        "name": "Abuleo 12 years  (Panama)",
+        "price": "3500 Ft"
+      },
+      {
+        "name": "Abuleo Anejo",
+        "price": "1800 Ft"
+      },
+      {
+        "name": "Bacardi 8 years",
+        "price": "3000 Ft"
+      },
+      {
+        "name": "Botran 18 years Solera 1993",
+        "price": "3900 Ft"
+      },
+      {
+        "name": "Brugal Anejo",
+        "price": "2000 Ft"
+      },
+      {
+        "name": "Brugal Rum 1888",
+        "price": "3600 Ft"
+      },
+      {
+        "name": "Bumbu XO",
+        "price": "3900 Ft"
+      },
+      {
+        "name": "Dictador 20 years",
+        "price": "4800 Ft"
+      },
+      {
+        "name": "Dictador Tokaji Cask",
+        "price": "14900 Ft",
+        "img": "./images/p_c6d1f2d8518d9fae0c0dd2fe8569.jpg"
+      },
+      {
+        "name": "Dictador XO Insolent",
+        "price": "8600 Ft"
+      }
+    ]
+  },
+  "Mezcal, Sotol,Tequila": [
+    {
+      "name": "1800 Reposado Tequila",
+      "price": "3400 Ft"
+    },
+    {
+      "name": "Agave De Cortes Mezcal",
+      "price": "4500 Ft"
+    },
+    {
+      "name": "Butterfly Tequila",
+      "price": "3500 Ft"
+    },
+    {
+      "name": "Cabo Maya Plata",
+      "price": "4000 Ft"
+    },
+    {
+      "name": "Casa Vieja Blanco Tequila",
+      "price": "3200 Ft"
+    },
+    {
+      "name": "Cazcabel Coffee Tequila liqueur",
+      "price": "3000 Ft"
+    },
+    {
+      "name": "Cenote Anejo Tequila",
+      "price": "4600 Ft"
+    },
+    {
+      "name": "Cofradia Anejo Tequila",
+      "price": "3400 Ft"
+    },
+    {
+      "name": "Corralejo Reposado Tequila",
+      "price": "2800 Ft"
+    },
+    {
+      "name": "Derrumbes N.1 Oaxaca Mezcal",
+      "price": "3900 Ft"
+    },
+    {
+      "name": "Derrumbes N.1 Tamaulipas Mezcal",
+      "price": "4800 Ft"
+    },
+    {
+      "name": "Derrumbes N.3 Oaxaca",
+      "price": "3500 Ft"
+    },
+    {
+      "name": "Derrumbes Tamaulipas 47,9% Mezcal",
+      "price": "4800 Ft"
+    },
+    {
+      "name": "Do Ramon Reposado",
+      "price": "2900 Ft"
+    },
+    {
+      "name": "Do Ramon Silver",
+      "price": "2900 Ft"
+    },
+    {
+      "name": "Don Jose silver",
+      "price": "1800 Ft"
+    },
+    {
+      "name": "Don Ramon Espadin",
+      "price": "4500 Ft"
+    },
+    {
+      "name": "Don Ramon Platinum Plata",
+      "price": "3800 Ft"
+    },
+    {
+      "name": "Gusano Royo",
+      "price": "3200 Ft"
+    },
+    {
+      "name": "Herencia de Sanches Espadin Mezcal",
+      "price": "3200 Ft"
+    },
+    {
+      "name": "Herradura Plata",
+      "price": "3600 Ft"
+    },
+    {
+      "name": "Herradura Reposado",
+      "price": "4200 Ft"
+    },
+    {
+      "name": "Jimador Blanco Tequila",
+      "price": "1800 Ft"
+    },
+    {
+      "name": "Jimador Reposado",
+      "price": "1800 Ft"
+    },
+    {
+      "name": "KAH Anejo Tequila",
+      "price": "4000 Ft"
+    },
+    {
+      "name": "KAH Reposado",
+      "price": "3800 Ft"
+    },
+    {
+      "name": "KAH Silver",
+      "price": "3600 Ft"
+    },
+    {
+      "name": "Patron XO caffe",
+      "price": "4600 Ft"
+    },
+    {
+      "name": "Patron XO Caffe Dark Tequila",
+      "price": "3000 Ft"
+    }
+  ],
+  "Pálinka aged in oak barrels": [
+    {
+      "name": "Fülig Jimmy alma",
+      "price": "2800 Ft",
+      "img": "./images/p_a0339d1dcb0280d44574a0a3269a.jpg"
+    },
+    {
+      "name": "Fülig Jimmy Irsai Olivér szőlő",
+      "price": "2800 Ft",
+      "img": "./images/p_6de4eb88cf1a0443948e3c4e9862.jpg"
+    },
+    {
+      "name": "Fülig Jimmy körte",
+      "price": "2800 Ft",
+      "img": "./images/p_d914a2833412128a3de82f69a24c.jpg"
+    },
+    {
+      "name": "Fülig Jimmy meggy",
+      "price": "2800 Ft"
+    },
+    {
+      "name": "Fülig Jimmy sárgabarack",
+      "price": "2800 Ft",
+      "img": "./images/p_2a7f25904e27dfd54015ee254787.jpg"
+    },
+    {
+      "name": "Fülig Jimmy szilva",
+      "price": "2800 Ft",
+      "img": "./images/p_b155ae5c36bf43a09b9d5f15c01a.jpg"
+    },
+    {
+      "name": "Piszkos Fred Irsai Olivér szőlő",
+      "price": "3600 Ft",
+      "img": "./images/p_ead8e1d9e77f20df05532ca0dfe0.jpg"
+    },
+    {
+      "name": "Piszkos Fred Meggy",
+      "price": "3600 Ft"
+    },
+    {
+      "name": "Piszkos Fred szilva",
+      "price": "3600 Ft",
+      "img": "./images/p_0a0bd951f0714d68ef4d693d6570.jpg"
+    }
+  ],
+  "Vodka": [
+    {
+      "name": "Absolut 100",
+      "price": "2200 Ft"
+    },
+    {
+      "name": "Absolut Blue",
+      "price": "1800 Ft"
+    },
+    {
+      "name": "Absolut Citron",
+      "price": "1800 Ft"
+    },
+    {
+      "name": "Absolut Elix",
+      "price": "3500 Ft"
+    },
+    {
+      "name": "Beluga",
+      "price": "3500 Ft"
+    },
+    {
+      "name": "Belvedere",
+      "price": "3600 Ft"
+    },
+    {
+      "name": "Bols Platinnum",
+      "price": "1800 Ft"
+    },
+    {
+      "name": "Chopin",
+      "price": "2800 Ft"
+    },
+    {
+      "name": "Ciroc",
+      "price": "3000 Ft"
+    },
+    {
+      "name": "Ciroc",
+      "price": "3000 Ft"
+    },
+    {
+      "name": "Debowa Oak",
+      "price": "2200 Ft"
+    },
+    {
+      "name": "Eiko Handcrafted",
+      "price": "3500 Ft"
+    },
+    {
+      "name": "Elite",
+      "price": "3400 Ft"
+    },
+    {
+      "name": "Eristoff Platinum",
+      "price": "1800 Ft"
+    },
+    {
+      "name": "Finlandia",
+      "price": "1800 Ft"
+    },
+    {
+      "name": "Grey Goose",
+      "price": "3000 Ft"
+    },
+    {
+      "name": "Imperial Gold",
+      "price": "2000 Ft"
+    },
+    {
+      "name": "Koskenkorva",
+      "price": "1800 Ft"
+    },
+    {
+      "name": "Pravda",
+      "price": "2000 Ft"
+    },
+    {
+      "name": "Pravda Espresso",
+      "price": "2500 Ft"
+    },
+    {
+      "name": "Purity",
+      "price": "3500 Ft"
+    },
+    {
+      "name": "Royal Bison",
+      "price": "2500 Ft"
+    },
+    {
+      "name": "Russian Standard",
+      "price": "1800 Ft"
+    },
+    {
+      "name": "Russian Standard Gold",
+      "price": "2500 Ft"
+    },
+    {
+      "name": "Russian Standard Imperia",
+      "price": "2800 Ft"
+    },
+    {
+      "name": "Russian Standard Platinum",
+      "price": "2500 Ft"
+    },
+    {
+      "name": "Smirnoff Red",
+      "price": "1800 Ft"
+    },
+    {
+      "name": "Stolichnaya Elit",
+      "price": "3500 Ft"
+    },
+    {
+      "name": "Tenjaku",
+      "price": "2600 Ft"
+    },
+    {
+      "name": "Titos Handmade",
+      "price": "2500 Ft"
+    },
+    {
+      "name": "Zubrowka Biala",
+      "price": "1800 Ft"
+    }
+  ],
+  "Beers": [
+    {
+      "name": "Bush Blonde",
+      "price": "4000 Ft"
+    },
+    {
+      "name": "Chimay Blue",
+      "price": "5100 Ft"
+    },
+    {
+      "name": "Chimay White",
+      "price": "4600 Ft"
+    },
+    {
+      "name": "Corona",
+      "price": "2600 Ft"
+    },
+    {
+      "name": "Delirium Tremens",
+      "price": "4600 Ft"
+    },
+    {
+      "name": "Duvel",
+      "price": "3600 Ft"
+    },
+    {
+      "name": "Floris Kriek",
+      "price": "3900 Ft"
+    },
+    {
+      "name": "Gallica IPA",
+      "price": "3700 Ft"
+    },
+    {
+      "name": "Houblon Chouffe",
+      "price": "4200 Ft"
+    },
+    {
+      "name": "La Trappe Quadtrappel",
+      "price": "4000 Ft"
+    },
+    {
+      "name": "Leffe Blonde",
+      "price": "2900 Ft"
+    },
+    {
+      "name": "Lindemans Kriek",
+      "price": "3400 Ft"
+    },
+    {
+      "name": "Ohara's IPA",
+      "price": "3000 Ft"
+    },
+    {
+      "name": "Orval",
+      "price": "4200 Ft"
+    },
+    {
+      "name": "Pink Killer",
+      "price": "3200 Ft"
+    },
+    {
+      "name": "Pirat",
+      "price": "3800 Ft"
+    },
+    {
+      "name": "Scotch Silly",
+      "price": "3900 Ft"
+    },
+    {
+      "name": "Silly Divine",
+      "price": "4800 Ft"
+    },
+    {
+      "name": "Tete de Mort",
+      "price": "3900 Ft"
+    },
+    {
+      "name": "Trappistes Rockfort 10",
+      "price": "5600 Ft"
+    },
+    {
+      "name": "Trappistes Rockfort 6",
+      "price": "3800 Ft"
+    },
+    {
+      "name": "Trappistes Rockfort 6",
+      "price": "3800 Ft"
+    },
+    {
+      "name": "Trappistes Rockfort 8",
+      "price": "4500 Ft"
+    },
+    {
+      "name": "Trolls Cuvée",
+      "price": "3500 Ft"
+    },
+    {
+      "name": "Westmalle Trippel",
+      "price": "4000 Ft"
+    }
+  ],
+  "Liqueur": [
+    {
+      "name": "Bailey's",
+      "price": "1800 Ft"
+    },
+    {
+      "name": "Disaronno",
+      "price": "2500 Ft"
+    },
+    {
+      "name": "Jägermeister",
+      "price": "1800 Ft"
+    },
+    {
+      "name": "Sambuca",
+      "price": "2000 Ft"
+    },
+    {
+      "name": "Unicum",
+      "price": "1800 Ft"
+    }
+  ],
+  "Soft drinks": [
+    {
+      "name": "Coca cola (330ml)",
+      "price": "1000 Ft"
+    },
+    {
+      "name": "Grante Tropic Melon Juice 100% (250ml)",
+      "price": "700 Ft"
+    }
+  ]
+}
